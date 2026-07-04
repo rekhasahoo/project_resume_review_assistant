@@ -1,9 +1,0 @@
-CREATE TABLE IF NOT EXISTS users (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    full_name VARCHAR NOT NULL,
-    email VARCHAR NOT NULL UNIQUE,
-    hashed_password VARCHAR NOT NULL,
-    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
-);
-
-CREATE INDEX IF NOT EXISTS ix_users_email ON users (email);
